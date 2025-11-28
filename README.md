@@ -1,0 +1,1 @@
+# This is the new modularized structure for AWS accounts creation using Control Tower.
